@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using BelajarMVC.Models;
+using BelajarMVC.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 
 namespace BelajarMVC.Controllers
@@ -29,14 +30,31 @@ namespace BelajarMVC.Controllers
 
             Student student = new Student()
             {
-                id = 101,
+                Id = 101,
                 Name = "Fauzi",
                 Branch = "CSE",
                 Section = "A",
                 Gender = "Male"
             };
 
-            return View(student);
+            Address address = new Address()
+            {
+                Id = 101,
+                City = "Jakarta",
+                State = "DKI Jakarta",
+                Country = "Indonesia",
+                Pin = "10110"
+            };
+
+            StudentDetailsViewModel studentDetailsViewModel = new StudentDetailsViewModel()
+            {
+                Student = student,
+                Address = address,
+                Title ="Halaman Detail Murid",
+                Header = "Detail Murid"
+            };
+
+            return View(studentDetailsViewModel);
 
         }
     }

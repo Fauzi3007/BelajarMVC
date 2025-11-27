@@ -1,32 +1,41 @@
-﻿@model BelajarMVC.Models.Student
+﻿@model BelajarMVC.ViewModels.StudentDetailsViewModel
 @{
     Layout = null;
 }
-
-
-<!DOCTYPE html>
-
-<html>
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-    <meta name="viewport" content="width=device-width" />
-    <title>@ViewBag.Title</title>
+    <title>@Model?.Title</title>
 </head>
 <body>
-    <h1>@ViewBag.Header</h1>
+    <h1>@Model?.Header</h1>
     <div>
-        Id : @Model?.id
+        StudentId : @Model?.Student?.Id
     </div>
     <div>
-        Name : @Model?.Name
+        Name : @Model?.Student?.Name
     </div>
     <div>
-        Branch : @Model?.Branch
+        Branch : @Model?.Student?.Branch
     </div>
     <div>
-        Section : @Model?.Section
+        Section : @Model?.Student?.Section
     </div>
     <div>
-        Gender : @Model?.Gender
+        Gender : @Model?.Student?.Gender
+    </div>
+
+    <h1>Alamat Murid</h1>
+    <div>
+        City : @Model?.Address?.City
+    </div>
+    <div>
+        State : @Model?.Address?.State
+    </div>
+    <div>
+        Country : @Model?.Address?.Country
+    </div>
+    <div>
+        Pin : @Model?.Address?.Pin
     </div>
 </body>
 </html>

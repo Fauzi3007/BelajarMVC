@@ -1,0 +1,32 @@
+﻿@model BelajarMVC.Models.Student
+@{
+    Layout = null;
+}
+
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+</head>
+<body>
+    <h1>@ViewBag.Header</h1>
+    <div>
+        Id : @Model?.id
+    </div>
+    <div>
+        Name : @Model?.Name
+    </div>
+    <div>
+        Branch : @Model?.Branch
+    </div>
+    <div>
+        Section : @Model?.Section
+    </div>
+    <div>
+        Gender : @Model?.Gender
+    </div>
+</body>
+</html>
